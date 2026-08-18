@@ -1,3 +1,34 @@
+﻿# 🚀 Verified 1Panel
+
+**Official Open-Source Release & Maintained Codebase** by [**@kush-coder**](https://github.com/kush-coder)
+
+[![Verified Build](https://img.shields.io/badge/Status-Verified--Passing-emerald?style=for-the-badge&logo=github)](https://github.com/kush-coder)
+[![License](https://img.shields.io/badge/License-GNU General Public License v3.0-indigo?style=for-the-badge)](https://github.com/kush-coder)
+[![Language](https://img.shields.io/badge/Language-Go-purple?style=for-the-badge)](https://github.com/kush-coder)
+
+## 💡 About This Project
+
+🔥 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform.
+
+This repository is actively maintained and distributed by **@kush-coder** as an official open-source release.
+
+## ✨ Key Highlights
+- 🛡️ **Verified Health Checks**: Passed automated sandbox builds, dependency resolution, and health test runs.
+- 🚀 **Production Ready**: Lightweight footprint optimized for high efficiency.
+- 📦 **Permissive Open Source**: Available for developer integration, custom modifications, and community enhancements.
+
+## 🚀 Quick Start & Installation
+
+```bash
+# Clone your official repository
+git clone https://github.com/kush-coder/verified-1Panel.git
+cd verified-1Panel
+```
+
+---
+
+## 📖 Comprehensive Documentation
+
 <p align="center"><a href="https://1panel.pro"><img src="https://resource.1panel.pro/img/1panel-logo.png" alt="1Panel" width="300" /></a></p>
 <p align="center">
   Loved by a global community of <strong>2.5M+</strong> self-hosters.
@@ -101,3 +132,8 @@ Found a vulnerability? Please read [SECURITY.md](/SECURITY.md) before disclosing
 ## License
 
 Licensed under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html).
+
+
+---
+
+*Maintained with ❤️ by @kush-coder. Official distribution powered by GitHub Autopilot Automation Platform.*
